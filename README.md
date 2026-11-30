@@ -48,7 +48,8 @@ The foundational articles underpinning the most significant advances in vision t
 
 <div align="center">
   <!-- <img width="500" height="423" alt="image" src="https://github.com/user-attachments/assets/f28ec83f-27d0-4b56-ac4e-cbc57965b4b6" />-->
-<img width="490" height="320" alt="image" src="https://github.com/user-attachments/assets/a0c0ad92-91d9-44a3-b047-3f4e9b0489b2" />
+  <!-- <img width="490" height="320" alt="image" src="https://github.com/user-attachments/assets/a0c0ad92-91d9-44a3-b047-3f4e9b0489b2" /> -->
+ <img width="731" height="285" alt="image" src="https://github.com/user-attachments/assets/70990cbb-88fa-4df5-938e-7c5e5c058297" />
 </div>
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
@@ -657,7 +658,9 @@ The foundational articles underpinning the most significant advances in vision t
 
 ## LiDAR algorithms
 <div align="center">
-  <img width="530" height="333" alt="image" src="https://github.com/user-attachments/assets/ed305d7f-17d5-4640-8c06-c4f566e52b6f" />
+ <!-- <img width="530" height="333" alt="image" src="https://github.com/user-attachments/assets/ed305d7f-17d5-4640-8c06-c4f566e52b6f" /> -->
+  <img width="552" height="235" alt="image" src="https://github.com/user-attachments/assets/d57d0a86-c300-4eed-8e80-d2b54310434a" />
+
 </div>
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
