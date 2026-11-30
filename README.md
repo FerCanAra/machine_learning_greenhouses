@@ -1,4 +1,4 @@
-# Machine Learning in Precision Agriculture Robotics: A Systematic Review of Vision and LiDAR Perception in Greenhouses 🌱 🤖
+# Machine Learning in Agriculture: A Systematic Review of Vision and LiDAR Perception Algorithms in Greenhouses 🌱 🤖
 
 [![arXiv](https://img.shields.io/badge/arXiv-preprint-b31b1b.svg)](https://arxiv.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
