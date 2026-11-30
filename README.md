@@ -248,7 +248,7 @@ The foundational articles underpinning the most significant advances in vision t
 
 </details>
 <details>
-<summary><strong>Object detecction</strong></summary>
+<summary><strong>Object detection</strong></summary>
 
 <details>
   <summary><strong>1. Articles on mathematical foundations</strong></summary>
@@ -359,6 +359,8 @@ The foundational articles underpinning the most significant advances in vision t
   
   43. Xu, J., Zhang, X., Wang, X., Song, H., & Wang, Y. (2026). ELSF-DETR: an efficient lightweight network for detecting strawberry flowers pollination status in non-structured greenhouse environments. Computers and Electronics in Agriculture, 243, 111398. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925015042)].
 
+  44. Zheng, W., Dai, G., Hu, M., & Wang, P. (2025). A Robust Tomato Counting Framework for Greenhouse Inspection Robots Using YOLOv8 and Inter-Frame Prediction. Agronomy, 15(5), 1135. [[paper](https://doi.org/10.3390/agronomy15051135)].
+
 </details>
 
 <details>
@@ -448,59 +450,59 @@ The foundational articles underpinning the most significant advances in vision t
   <summary><strong>2. Articles on greenhouse farming</strong></summary>
 
  <!-- ----------------- FCN -------------------- -->
-  1. Gonzale, P., & Solarte, J. (2026). Semantic Segmentation Layer: A Nav2 Costmap Plugin for RGBD Semantic Segmentation. [[paper](https://github.com/kiwicampus/semantic_segmentation_layer)].
+  1. Cañadas-Aránega, F., Moreno, J. C., & Blanco-Claraco, J. L. (2026). GreenSeg: Ground Segmentation Algorithm for Agricultural Robots in Mediterranean Greenhouses using RGB-D Point Clouds. arXiv preprint arXiv:2605.25279. [[paper](https://arxiv.org/abs/2605.25279)].
   
-  2. Balaji, J. (2026). Efficient Groundfloor Segmentation for 3D Pointclouds. [[paper](https://github.com/open-edge-platform/edge-ai-suites/tree/main/robotics-ai-suites/components/groundfloor)].
+  2. Zhang, K., Gao, R., Shen, A., Wang, Y., Pang, G., Yang, L., et al. (2026). NJ-Unet: A novel Unet-based greenhouse tomato leaf segmentation neural network and its application. Information Processing in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2214317326000077)].
   
-  3. Cañadas-Aránega, F., Moreno, J. C., & Blanco-Claraco, J. L. (2026). GreenSeg: Ground Segmentation Algorithm for Agricultural Robots in Mediterranean Greenhouses using RGB-D Point Clouds. arXiv preprint arXiv:2605.25279. [[paper](https://arxiv.org/abs/2605.25279)].
+  3. Jia, W., Wang, Z., Zhao, R., Ji, Z., Yin, X., & Liu, G. (2025). FBSM: Foveabox-based boundary-aware segmentation method for green apples in natural orchards. Expert Systems with Applications, 260, 125426. [[paper](https://www.sciencedirect.com/science/article/pii/S0957417424022930)].
   
-  4. Zhang, K., Gao, R., Shen, A., Wang, Y., Pang, G., Yang, L., et al. (2026). NJ-Unet: A novel Unet-based greenhouse tomato leaf segmentation neural network and its application. Information Processing in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2214317326000077)].
+  4. Chen, G., Luan, H., & Zhang, X. (2025). A Multi-Scale Attention U-Net for Extracting Agricultural Greenhouses from Very High Resolution Imagery. IEEE CVIDL 2025, pp. 01-06. [[paper](https://ieeexplore.ieee.org/abstract/document/11085484)].
   
-  5. Jia, W., Wang, Z., Zhao, R., Ji, Z., Yin, X., & Liu, G. (2025). FBSM: Foveabox-based boundary-aware segmentation method for green apples in natural orchards. Expert Systems with Applications, 260, 125426. [[paper](https://www.sciencedirect.com/science/article/pii/S0957417424022930)].
+  5. Bhavani, V., Pradeepini, G., & Kavya, K. C. S. (2026). An attention U-Net–enabled precision agriculture pipeline for turmeric disease detection and mapping. International Journal of System Assurance Engineering and Management, 1-16. [[paper](https://link.springer.com/article/10.1007/s13198-026-03168-1)].
   
-  6. Chen, G., Luan, H., & Zhang, X. (2025). A Multi-Scale Attention U-Net for Extracting Agricultural Greenhouses from Very High Resolution Imagery. IEEE CVIDL 2025, pp. 01-06. [[paper](https://ieeexplore.ieee.org/abstract/document/11085484)].
+  6. Dubey, P., & Dubey, P. (2026). ViT-U-Net fusion model for accurate localization and recognition of plant leaf diseases. Discover Artificial Intelligence, 6(1), 221. [[paper](https://link.springer.com/article/10.1007/s44163-026-01006-8)].
   
-  7. Bhavani, V., Pradeepini, G., & Kavya, K. C. S. (2026). An attention U-Net–enabled precision agriculture pipeline for turmeric disease detection and mapping. International Journal of System Assurance Engineering and Management, 1-16. [[paper](https://link.springer.com/article/10.1007/s13198-026-03168-1)].
+  7. Sivamurugan, J., Naveen, G., & Rajalakshmi, D. (2025). A Hybrid U-Net with Active Contours for Plant Leaf Disease Segmentation and Classification. IEEE ICEARS 2025, pp. 1799-1804. [[paper](https://ieeexplore.ieee.org/abstract/document/10940206)].
   
-  8. Dubey, P., & Dubey, P. (2026). ViT-U-Net fusion model for accurate localization and recognition of plant leaf diseases. Discover Artificial Intelligence, 6(1), 221. [[paper](https://link.springer.com/article/10.1007/s44163-026-01006-8)].
+  8. Ghantasala, G. P., Dasari, S., Kumar, P. P., Suman, B., Kumar, A. R., Reddy, A., & Vidyullatha, P. (2026). Deep Learning Framework for Multi-Class Tomato Leaf Disease Detection from Segmented Images. Genetics and Molecular Research. [[paper](https://geneticsmr.com/index.php/gmr/article/view/1672)].
   
-  9. Sivamurugan, J., Naveen, G., & Rajalakshmi, D. (2025). A Hybrid U-Net with Active Contours for Plant Leaf Disease Segmentation and Classification. IEEE ICEARS 2025, pp. 1799-1804. [[paper](https://ieeexplore.ieee.org/abstract/document/10940206)].
+  9. Li, J., Guo, Z., Ye, L., & Lai, Z. (2025). Visual navigation path recognition method for tea plantation based on improved DeeplabV3+. Smart Agricultural Technology, 101555. [[paper](https://www.sciencedirect.com/science/article/pii/S2772375525007865)].
   
-  10. Ghantasala, G. P., Dasari, S., Kumar, P. P., Suman, B., Kumar, A. R., Reddy, A., & Vidyullatha, P. (2026). Deep Learning Framework for Multi-Class Tomato Leaf Disease Detection from Segmented Images. Genetics and Molecular Research. [[paper](https://geneticsmr.com/index.php/gmr/article/view/1672)].
+  10. Pisharody, S. N., Duraisamy, P., Rangarajan, A. K., Whetton, R. L., & Herrero-Langreo, A. (2025). Precise tomato ripeness estimation and yield prediction using transformer based segmentation-SegLoRA. Computers and Electronics in Agriculture, 233, 110172. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925002789)].
   
-  11. Li, J., Guo, Z., Ye, L., & Lai, Z. (2025). Visual navigation path recognition method for tea plantation based on improved DeeplabV3+. Smart Agricultural Technology, 101555. [[paper](https://www.sciencedirect.com/science/article/pii/S2772375525007865)].
+  11. Florea, C., Florea, L., & Ivanovici, M. (2025). Adaptive Select Loss Strategy for Semantic Segmentation of Agricultural Crop Images. IEEE JSTARS. [[paper](https://ieeexplore.ieee.org/abstract/document/11081431)].
   
-  12. Pisharody, S. N., Duraisamy, P., Rangarajan, A. K., Whetton, R. L., & Herrero-Langreo, A. (2025). Precise tomato ripeness estimation and yield prediction using transformer based segmentation-SegLoRA. Computers and Electronics in Agriculture, 233, 110172. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925002789)].
+  12. Han, Z., Qiao, C., Qin, Y., Chen, F., Li, Y., Zhang, L., & Zhang, Y. (2026). Quantitative characterization of lesion features and analysis of coupled stress effects of mixed infection by downy mildew and powdery mildew pathogens in cucumbers based on instance segmentation. Computers and Electronics in Agriculture, 242, 111286. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925013924)].
   
-  13. Florea, C., Florea, L., & Ivanovici, M. (2025). Adaptive Select Loss Strategy for Semantic Segmentation of Agricultural Crop Images. IEEE JSTARS. [[paper](https://ieeexplore.ieee.org/abstract/document/11081431)].
+  13. Dong, M., Cao, H., Zhao, T., & Zhao, X. (2025). SegFormer-based nectar source segmentation in remote sensing imagery. Frontiers in Plant Science, 16, 1666619. [[paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1666619/full)].
   
-  14. Han, Z., Qiao, C., Qin, Y., Chen, F., Li, Y., Zhang, L., & Zhang, Y. (2026). Quantitative characterization of lesion features and analysis of coupled stress effects of mixed infection by downy mildew and powdery mildew pathogens in cucumbers based on instance segmentation. Computers and Electronics in Agriculture, 242, 111286. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925013924)].
+  14. Xiang, P., Pan, F., Liu, T., Zhao, X., Hu, M., He, D., & Zhang, B. (2025). MixSegNext: A CNN-Transformer hybrid model for semantic segmentation and picking point localization algorithm of Sichuan pepper in natural environments. Computers and Electronics in Agriculture, 237, 110564. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925006702)].
   
-  15. Dong, M., Cao, H., Zhao, T., & Zhao, X. (2025). SegFormer-based nectar source segmentation in remote sensing imagery. Frontiers in Plant Science, 16, 1666619. [[paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1666619/full)].
+  15. Dorokhov, A., Smirnov, I., & Kutyrev, A. (2025). Autonomous Navigation of Robotic Platforms in Orchards: Semantic Segmentation and Path Planning. Int. Conf. on Agriculture Digitalization and Organic Production, pp. 1-13. Springer. [[paper](https://link.springer.com/chapter/10.1007/978-3-032-07171-2_1)].
   
-  16. Xiang, P., Pan, F., Liu, T., Zhao, X., Hu, M., He, D., & Zhang, B. (2025). MixSegNext: A CNN-Transformer hybrid model for semantic segmentation and picking point localization algorithm of Sichuan pepper in natural environments. Computers and Electronics in Agriculture, 237, 110564. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925006702)].
+  16. Cui, J., Zhang, L., Gao, L., Bai, C., & Yang, L. (2025). Cherry-Net: real-time segmentation algorithm of cherry maturity based on improved PIDNet. Frontiers in Plant Science, 16, 1607205. [[paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1607205/full)].
   
-  17. Dorokhov, A., Smirnov, I., & Kutyrev, A. (2025). Autonomous Navigation of Robotic Platforms in Orchards: Semantic Segmentation and Path Planning. Int. Conf. on Agriculture Digitalization and Organic Production, pp. 1-13. Springer. [[paper](https://link.springer.com/chapter/10.1007/978-3-032-07171-2_1)].
+  17. Wu, J., Rao, Y., Zeng, S., & Zhang, B. (2025). Pre-trained SAM as data augmentation for image segmentation. CAAI Transactions on Intelligence Technology, 10(1), 268-282. [[paper](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.12381)].
   
-  18. Cui, J., Zhang, L., Gao, L., Bai, C., & Yang, L. (2025). Cherry-Net: real-time segmentation algorithm of cherry maturity based on improved PIDNet. Frontiers in Plant Science, 16, 1607205. [[paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1607205/full)].
+  18. Huang, Z., Lee, W. S., Yang, P., Ampatzidis, Y., Shinsuke, A., & Peres, N. A. (2025). Advanced canopy size estimation in strawberry production: a machine learning approach using YOLOv11 and SAM. Computers and Electronics in Agriculture, 236, 110501. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925006076)].
   
-  19. Wu, J., Rao, Y., Zeng, S., & Zhang, B. (2025). Pre-trained SAM as data augmentation for image segmentation. CAAI Transactions on Intelligence Technology, 10(1), 268-282. [[paper](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.12381)].
+  19. Qiu, X., Zhu, F., Huang, P., Chen, H., Li, Y., Pu, C., Li, Z., Zhong, D., Xoang, C., Chen, J., & Wang, S. (2025). Quantifying high-temperature-induced reproductive growth imbalance in citrus at anthesis: Insights from the CF-ASPM model. Computers and Electronics in Agriculture, 236, 110421. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925005277)].
   
-  20. Huang, Z., Lee, W. S., Yang, P., Ampatzidis, Y., Shinsuke, A., & Peres, N. A. (2025). Advanced canopy size estimation in strawberry production: a machine learning approach using YOLOv11 and SAM. Computers and Electronics in Agriculture, 236, 110501. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925006076)].
+  20. González-Muñoz, A., Wu, D. J., Perera-Rodríguez, A. B., Rekik, M., Giancola, S., Wulff, B. B., & Gardener, C. (2025). A high-throughput pipeline for phenotyping, object detection and quantification of leaf trichomes. Theoretical and Applied Genetics, 138(8), 188. [[paper](https://link.springer.com/article/10.1007/s00122-025-04967-z)].
   
-  21. Qiu, X., Zhu, F., Huang, P., Chen, H., Li, Y., Pu, C., Li, Z., Zhong, D., Xoang, C., Chen, J., & Wang, S. (2025). Quantifying high-temperature-induced reproductive growth imbalance in citrus at anthesis: Insights from the CF-ASPM model. Computers and Electronics in Agriculture, 236, 110421. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925005277)].
+  21. Oehme, L. H., Boysen, J., Wu, Z., Stein, A., & Müller, J. (2026). Orchestrating segment anything models to accelerate segmentation annotation on agricultural image datasets. Frontiers in Artificial Intelligence, 8, 1748468. [[paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12872900/)].
   
-  22. González-Muñoz, A., Wu, D. J., Perera-Rodríguez, A. B., Rekik, M., Giancola, S., Wulff, B. B., & Gardener, C. (2025). A high-throughput pipeline for phenotyping, object detection and quantification of leaf trichomes. Theoretical and Applied Genetics, 138(8), 188. [[paper](https://link.springer.com/article/10.1007/s00122-025-04967-z)].
+  22. Liu, F., Hu, Y., Zhou, Q., & Zou, H. (2026). ReLeaf-SAM: reliability-guided detail compensation for SAM-based plant disease segmentation. Frontiers in Plant Science, 17, 1865649. [[paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1865649/full)].
   
-  23. Oehme, L. H., Boysen, J., Wu, Z., Stein, A., & Müller, J. (2026). Orchestrating segment anything models to accelerate segmentation annotation on agricultural image datasets. Frontiers in Artificial Intelligence, 8, 1748468. [[paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12872900/)].
+  23. Afzaal, H., Farooque, A. A., Randhawa, G. S., Schumann, A. W., Krouglicof, N., Gill, Y. S., & Zaman, Q. U. (2026). Zero-shot crop segmentation via 3D depth-aware vision pipeline using unsupervised clustering. Artificial Intelligence in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2589721726000462)].
   
-  24. Liu, F., Hu, Y., Zhou, Q., & Zou, H. (2026). ReLeaf-SAM: reliability-guided detail compensation for SAM-based plant disease segmentation. Frontiers in Plant Science, 17, 1865649. [[paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1865649/full)].
-  
-  25. Afzaal, H., Farooque, A. A., Randhawa, G. S., Schumann, A. W., Krouglicof, N., Gill, Y. S., & Zaman, Q. U. (2026). Zero-shot crop segmentation via 3D depth-aware vision pipeline using unsupervised clustering. Artificial Intelligence in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2589721726000462)].
-  
-  26. An, Q., He, X., Deng, X., Xing, G., Liu, Y., Zhou, H., et al. (2026). Rethinking spot spraying perception frameworks: A real-time segmentation approach integrating crop contours and the weed index. Artificial Intelligence in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2589721726000656)].
+  24. An, Q., He, X., Deng, X., Xing, G., Liu, Y., Zhou, H., et al. (2026). Rethinking spot spraying perception frameworks: A real-time segmentation approach integrating crop contours and the weed index. Artificial Intelligence in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2589721726000656)].
   
       
+  25. Yuan, H., Liang, Y., & Li, Z. (2024). Development of autonomous navigation system based on neural network and visual servoing for row-crop tracking in vegetable greenhouses. Smart Agricultural Technology, 9, 100572. [[paper](https://doi.org/10.1016/j.atech.2024.100572)].
+
+  26. Wang, F., Hu, X., et al. (2026). A deep learning-based VMSNet for high-precision point cloud segmentation and ripe tomato diameter phenotyping in greenhouses. Smart Agricultural Technology, 102082. [[paper](https://doi.org/10.1016/j.atech.2026.102082)].
+
 </details>
 
 <details>
@@ -554,6 +556,10 @@ The foundational articles underpinning the most significant advances in vision t
 
 24. Gao, G., Fang, L., Zhang, Z., & Li, J. (2025). Advancing lightweight and efficient detection of tomato main stems for edge device deployment. Artificial Intelligence in Agriculture. — Reason: detection-focused study, not referenced by a Segmentation citation key. [[paper](https://www.sciencedirect.com/science/article/pii/S2589721725000972)].
 
+25. Gonzale, P., & Solarte, J. (2026). Semantic Segmentation Layer: A Nav2 Costmap Plugin for RGBD Semantic Segmentation. — Reason: software repository without an associated paper (E4). [[paper](https://github.com/kiwicampus/semantic_segmentation_layer)].
+
+26. Balaji, J. (2026). Efficient Groundfloor Segmentation for 3D Pointclouds. — Reason: software repository without an associated paper (E4). [[paper](https://github.com/open-edge-platform/edge-ai-suites/tree/main/robotics-ai-suites/components/groundfloor)].
+
 </details>
 
 
@@ -603,6 +609,8 @@ The foundational articles underpinning the most significant advances in vision t
   7. Huo, Y., Liu, Y., He, P., Hu, L., Gao, W., & Gu, L. (2025). Identifying Tomato Growth Stages in Protected Agriculture with StyleGAN3–Synthetic Images and Vision Transformer. Agriculture, 15(2), 120. [[paper](https://iopscience.iop.org/article/10.1088/2631-8695/ae086a/meta)]
 
 
+  8. Adebola, S., Xie, S., Kim, C. M., Kerr, J., et al. (2025). GrowSplat: Constructing Temporal Digital Twins of Plants with Gaussian Splats. In 2025 IEEE 21st International Conference on Automation Science and Engineering (CASE), pp. 1766-1773. [[paper](https://doi.org/10.1109/CASE58245.2025.11163998)].
+
 </details>
 
 <details>
@@ -647,7 +655,7 @@ The foundational articles underpinning the most significant advances in vision t
 <!-- ---------------------------------------------------------- Algorim --------------------------------------------------------- -->
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 
-## LiDAR algorithms for robotics
+## LiDAR algorithms
 <div align="center">
   <img width="530" height="333" alt="image" src="https://github.com/user-attachments/assets/ed305d7f-17d5-4640-8c06-c4f566e52b6f" />
 </div>
@@ -772,7 +780,7 @@ The foundational articles underpinning the most significant advances in vision t
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 
 <details>
-<summary><strong>Objetc detection</strong></summary>
+<summary><strong>Object detection</strong></summary>
   
 <details>
   <summary><strong>1. Articles on mathematical foundations</strong></summary>
@@ -796,29 +804,25 @@ The foundational articles underpinning the most significant advances in vision t
 
  <!-- ----------------- SECOND -------------------- -->
 
-  1. Huang, Z., Yang, N., Cao, R., Li, Z., He, Y., & Feng, X. (2025). Autonomous navigation system in various greenhouse scenarios based on improved FAST-LIO2. Computers and Electronics in Agriculture, 234, 110279. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925003850)]
-
-  2. Tan, H., Zhao, X., Fu, H., Yang, M., & Zhai, C. (2025). A novel fusion positioning navigation system for greenhouse strawberry spraying robot using LiDAR and ultrasonic tags. Agriculture Communications, 3(2), 100087. [[paper](https://www.sciencedirect.com/science/article/pii/S2949798125000171)]
+  1. Tan, H., Zhao, X., Fu, H., Yang, M., & Zhai, C. (2025). A novel fusion positioning navigation system for greenhouse strawberry spraying robot using LiDAR and ultrasonic tags. Agriculture Communications, 3(2), 100087. [[paper](https://www.sciencedirect.com/science/article/pii/S2949798125000171)]
 
  <!-- ----------------- POINTRCNN -------------------- -->
 
-  3. Ma, H., Wen, W., Gou, W., Lu, X., Fan, J., Zhang, M., Liang, Y., Gu, S., & Guo, X. (2025). 3D time-series phenotyping of lettuce in greenhouses. Biosystems Engineering, 250, 250-269. [[paper](https://www.sciencedirect.com/science/article/pii/S1537511025000042)]
+  2. Ma, H., Wen, W., Gou, W., Lu, X., Fan, J., Zhang, M., Liang, Y., Gu, S., & Guo, X. (2025). 3D time-series phenotyping of lettuce in greenhouses. Biosystems Engineering, 250, 250-269. [[paper](https://www.sciencedirect.com/science/article/pii/S1537511025000042)]
 
  <!-- ----------------- PointPillars -------------------- -->
 
  <!-- ----------------- PV-RCNN -------------------- -->
 
-  4. Werner, H., Delea, C., Zantopp, N., Au, C. N., & Tiedemann, T. (2025, October). Advancing Maritime Perception: PV-RCNN for 3D LiDAR Object Detection. In Journal of Physics: Conference Series (Vol. 3123, No. 1, p. 012026). IOP Publishing. [[paper](https://iopscience.iop.org/article/10.1088/1742-6596/3123/1/012026/meta)]
-
-  5. Jang, S. H., Cho, H. R., Hong, H. G., Kwon, T. H., Cho, Y. J., Yun, H. Y., Lee, Y.J., Ahn, W.J., & Lim, M. T. (2026). FruitTrackDB: a multi-sensor dataset for intelligent navigation in real orchard environments. Intelligent Service Robotics, 19(3), 50. [[paper](https://link.springer.com/article/10.1007/s11370-026-00702-9)]
+  3. Werner, H., Delea, C., Zantopp, N., Au, C. N., & Tiedemann, T. (2025, October). Advancing Maritime Perception: PV-RCNN for 3D LiDAR Object Detection. In Journal of Physics: Conference Series (Vol. 3123, No. 1, p. 012026). IOP Publishing. [[paper](https://iopscience.iop.org/article/10.1088/1742-6596/3123/1/012026/meta)]
 
  <!-- ----------------- CenterPoint -------------------- -->
 
-  6. Fang, W., Bi, C., Zhou, J., Yu, H., & Zhao, M. (2025). 3D LiDAR-based crop row detection for soybean at maturity under different planting densities. Computers and Electronics in Agriculture, 239, 111046. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925011524)]
+  4. Fang, W., Bi, C., Zhou, J., Yu, H., & Zhao, M. (2025). 3D LiDAR-based crop row detection for soybean at maturity under different planting densities. Computers and Electronics in Agriculture, 239, 111046. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925011524)]
 
  <!-- ----------------- DETR3D -------------------- -->
 
-  7. Zhang, D., Gajardo, J., Medic, T., Katircioglu, I., Boss, M., Kirchgessner, N., Walter, A., & Roth, L. (2025). Wheat3dgs: In-field 3d reconstruction, instance segmentation and phenotyping of wheat heads with gaussian splatting. In Proceedings of the Computer Vision and Pattern Recognition Conference (pp. 5360-5370). [[paper](https://openaccess.thecvf.com/content/CVPR2025W/V4A/html/Zhang_Wheat3DGS_In-field_3D_Reconstruction_Instance_Segmentation_and_Phenotyping_of_Wheat_CVPRW_2025_paper.html)]
+  5. Zhang, D., Gajardo, J., Medic, T., Katircioglu, I., Boss, M., Kirchgessner, N., Walter, A., & Roth, L. (2025). Wheat3dgs: In-field 3d reconstruction, instance segmentation and phenotyping of wheat heads with gaussian splatting. In Proceedings of the Computer Vision and Pattern Recognition Conference (pp. 5360-5370). [[paper](https://openaccess.thecvf.com/content/CVPR2025W/V4A/html/Zhang_Wheat3DGS_In-field_3D_Reconstruction_Instance_Segmentation_and_Phenotyping_of_Wheat_CVPRW_2025_paper.html)]
 
 </details>
 
@@ -827,7 +831,7 @@ The foundational articles underpinning the most significant advances in vision t
 
   1. Khan, Z., Shen, Y., & Liu, H. (2025). Object detection in agriculture: A comprehensive review of methods, applications, challenges, and future directions. Agriculture, 15(13), 1351. — Reason: survey/review article, not a primary study. [[paper](https://www.mdpi.com/2077-0472/15/13/1351)].
   
-  2. Huang, Z., Yang, N., Cao, R., Li, Z., He, Y., & Feng, X. (2025). Autonomous navigation system in various greenhouse scenarios based on improved FAST-LIO2. Computers and Electronics in Agriculture, 234, 110279. — Reason: SLAM-based navigation-system paper, not referenced by a Detection citation key. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925003850)].
+  2. Huang, Z., Yang, N., Cao, R., Li, Z., He, Y., & Feng, X. (2025). Autonomous navigation system in various greenhouse scenarios based on improved FAST-LIO2. Computers and Electronics in Agriculture, 234, 110279. — Reason: purely geometric SLAM/odometry pipeline without a learned component (E3). [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925003850)].
   
   3. Tan, H., Zhao, X., Fu, H., Yang, M., & Zhai, C. (2025). A novel fusion positioning navigation system for greenhouse strawberry spraying robot using LiDAR and ultrasonic tags. Agriculture Communications, 3(2), 100087. — Reason: positioning/navigation-system paper, not a detection-algorithm study. [[paper](https://www.sciencedirect.com/science/article/pii/S2949798125000171)].
   
@@ -854,6 +858,8 @@ The foundational articles underpinning the most significant advances in vision t
   14. Zhang, D., Gajardo, J., Medic, T., Katircioglu, I., Boss, M., Kirchgessner, N., Walter, A., & Roth, L. (2025). Wheat3dgs: In-field 3D reconstruction, instance segmentation and phenotyping of wheat heads with gaussian splatting. Proc. CVPR 2025 Workshops, pp. 5360-5370. — Reason: open-field wheat phenotyping via Gaussian splatting, not referenced by a Detection citation key. [[paper](https://openaccess.thecvf.com/content/CVPR2025W/V4A/html/Zhang_Wheat3DGS_In-field_3D_Reconstruction_Instance_Segmentation_and_Phenotyping_of_Wheat_CVPRW_2025_paper.html)].
   
   15. González-Muñoz, A., Wu, D. J., Perera-Rodríguez, A. B., Rekik, M., Giancola, S., Wulff, B. B., & Gardener, C. (2025). A high-throughput pipeline for phenotyping, object detection and quantification of leaf trichomes. Theoretical and Applied Genetics, 138(8), 188. — Reason: leaf-trichome phenotyping, not referenced by a Detection citation key. [[paper](https://link.springer.com/article/10.1007/s00122-025-04967-z)].
+
+  16. Jang, S. H., Cho, H. R., Hong, H. G., Kwon, T. H., Cho, Y. J., Yun, H. Y., Lee, Y.J., Ahn, W.J., & Lim, M. T. (2026). FruitTrackDB: a multi-sensor dataset for intelligent navigation in real orchard environments. Intelligent Service Robotics, 19(3), 50. — Reason: orchard environment, outside the greenhouse scope (E1). [[paper](https://link.springer.com/article/10.1007/s11370-026-00702-9)]
 
 </details>
 
@@ -968,11 +974,9 @@ The foundational articles underpinning the most significant advances in vision t
 
 4. Zhou, L., Xu, Y., Zhang, C., Zhang, X., Wu, Q., Bian, L., Elsherbiny, O., & Zhang, H. (2026). From pixels to points: An AI framework with weaker-and-fewer-labels for lightweight 3D phenotyping using 2D-3D coordinate mapping and VLMs. Artificial Intelligence in Agriculture. [[paper](https://www.sciencedirect.com/science/article/pii/S2589721726000139)].
 
-5. Huang, Z., Yang, N., Cao, R., Li, Z., He, Y., & Feng, X. (2025). Autonomous navigation system in various greenhouse scenarios based on improved FAST-LIO2. Computers and Electronics in Agriculture, 234, 110279. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169925003850)].
+5. Lielamurs, E., Sayed, I., Cvetkovs, A., Novickis, R., Zencovs, A., Celitans, M., Bizums, A., Dimitrakopoulos, G., Kaszzescha, J., & Ozols, K. (2025). A distributed time-of-flight sensor system for autonomous vehicles: architecture, sensor fusion, and spiking neural network perception. Electronics, 14(7), 1375. [[paper](https://www.mdpi.com/2079-9292/14/7/1375)].
 
-6. Lielamurs, E., Sayed, I., Cvetkovs, A., Novickis, R., Zencovs, A., Celitans, M., Bizums, A., Dimitrakopoulos, G., Kaszzescha, J., & Ozols, K. (2025). A distributed time-of-flight sensor system for autonomous vehicles: architecture, sensor fusion, and spiking neural network perception. Electronics, 14(7), 1375. [[paper](https://www.mdpi.com/2079-9292/14/7/1375)].
-
-7. Yuan, M., Wang, D., Lin, J., Yang, S., & Ning, J. (2025). SSP-MambaNet: An automated system for detection and counting of missing seedlings in glass greenhouse-grown virus-free strawberry. Plant Phenomics, 7(2), 100043. [[paper](https://www.sciencedirect.com/science/article/pii/S2643651525000494)].
+6. Yuan, M., Wang, D., Lin, J., Yang, S., & Ning, J. (2025). SSP-MambaNet: An automated system for detection and counting of missing seedlings in glass greenhouse-grown virus-free strawberry. Plant Phenomics, 7(2), 100043. [[paper](https://www.sciencedirect.com/science/article/pii/S2643651525000494)].
 
 
 </details>
@@ -991,6 +995,10 @@ The foundational articles underpinning the most significant advances in vision t
 5. Li, K., Sha, Z., Xue, W., Chen, X., Mao, H., & Tan, G. (2020). A fast modeling and optimization scheme for greenhouse environmental system using proper orthogonal decomposition and multi-objective genetic algorithm. Computers and Electronics in Agriculture, 168, 105096. — Reason: environmental-control modeling study, not a vision/LiDAR ML paper and outside the review's 2024-onward search window. [[paper](https://www.sciencedirect.com/science/article/pii/S0168169919309172)].
 
 </details>
+
+
+</details>
+
 
 
 </details>
