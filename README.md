@@ -28,7 +28,7 @@ Soon!
 The full extraction sheet of the 204 included studies (publication type, year, primary and secondary scopes, sensing modality, architecture, application, crop, country of the research group, test bed, availability of code and data, and quality-assessment scores) and the list of excluded records with the reason for each exclusion are available in this repository:
 
 - ```data/extraction_sheet_204.csv``` — one row per included study.
-- ```data/excluded_records.csv``` — records excluded at each PRISMA stage, with the criterion applied (E1–E6, I3).
+- The ```excluded papers```, with the criterion applied (E1–E6, I3), are available in the drop-down menus of this repository, with the aim of classifying them.
 
 The lists below are a browsable summary of the same information, grouped by modality and scope; entries excluded during selection are listed with the reason for their exclusion.
 
