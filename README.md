@@ -2,8 +2,8 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-preprint-b31b1b.svg)](https://arxiv.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Last Updated](https://img.shields.io/badge/last%20updated-2026--09-blue)](.)
-[![Papers Reviewed](https://img.shields.io/badge/papers%20reviewed-208-success)](.)
+[![Last Updated](https://img.shields.io/badge/last%20updated-2026--11-blue)](.)
+[![Papers Reviewed](https://img.shields.io/badge/papers%20reviewed-204-success)](.)
  
 A curated, actively maintained repository accompanying our systematic review on machine learning algorithms for vision and LiDAR perception in greenhouses. It provides a structured, browsable overview of the foundational (base) algorithms and of the 204 primary studies analysed, organised around four scopes — classification, detection, segmentation, and generation/reconstruction — for both vision and 3D LiDAR modalities.
 
