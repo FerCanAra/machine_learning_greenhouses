@@ -5,7 +5,32 @@
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026--09-blue)](.)
 [![Papers Reviewed](https://img.shields.io/badge/papers%20reviewed-208-success)](.)
  
-A curated, actively maintained repository accompanying our systematic review on machine learning algorithms for vision and LiDAR perception in greenhouse mobile robotics. It provides a structured, browsable overview of the foundational algorithms and the 208 primary studies analyzed, organized around four scopes — **classification, detection, segmentation, and generation/reconstruction** — for both **vision** and **3D LiDAR** modalities.
+A curated, actively maintained repository accompanying our systematic review on machine learning algorithms for vision and LiDAR perception in greenhouses. It provides a structured, browsable overview of the foundational (base) algorithms and of the 204 primary studies analysed, organised around four scopes — classification, detection, segmentation, and generation/reconstruction — for both vision and 3D LiDAR modalities.
+
+## Review at a glance V0.1
+
+- Method: PRISMA 2020 systematic review of studies published from January 2024 to October 2026.
+- Search: WoS (102), Scopus (103), IEEE Xplore (55), Google Scholar (165) and ScienceDirect (50) — 475 records.
+- Selection: 151 removed before screening (89 duplicates, E5; 62 published before 2024, I3) → 324 screened by title and abstract, 49 excluded (E2: 10, E3: 24, E4: 15) → 275 full texts assessed, 71 excluded (E1: 32, E6: 39) → 204 studies included.
+- Eligibility criteria: I1 data acquired or validated in a greenhouse or other protected-cultivation structure; I2 ML/DL applied to camera and/or LiDAR data; I3 primary research from January 2024, in English; I4 quantitative results. E1 not a greenhouse setting (open field, orchard, plantation, simulation only); E2 non-imaging sensors only; E3 no learned component (e.g., purely geometric SLAM); E4 reviews, surveys and software repositories without a paper; E5 duplicates; E6 quality score below 3/6.
+- Quality assessment: six questions (task definition, dataset, validation protocol, metrics, baseline comparison, conclusions), each scored 1 / 0.5 / 0.
+
+## Citation
+
+If you use this repository or the associated review, please cite:
+
+```bibtex
+Soon!
+```
+
+## Data and extraction sheet
+
+The full extraction sheet of the 204 included studies (publication type, year, primary and secondary scopes, sensing modality, architecture, application, crop, country of the research group, test bed, availability of code and data, and quality-assessment scores) and the list of excluded records with the reason for each exclusion are available in this repository:
+
+- ```data/extraction_sheet_204.csv``` — one row per included study.
+- ```data/excluded_records.csv``` — records excluded at each PRISMA stage, with the criterion applied (E1–E6, I3).
+
+The lists below are a browsable summary of the same information, grouped by modality and scope; entries excluded during selection are listed with the reason for their exclusion.
 
 <div align="center"> 
   <img width="607" height="415" alt="image" src="https://github.com/user-attachments/assets/df75a052-c2bd-43d0-badb-564b9c739569" />
@@ -17,16 +42,6 @@ A curated, actively maintained repository accompanying our systematic review on 
 
 *Website: https://linktr.ee/FerCanAra*
 
-<!-- Algoritmo de visión que utilizan -->
-
-## Citation
-
-If you use this repository or the associated review, please cite:
-
-```bibtex
-Soon!
-```
- 
 ## Vision algorithms for robotics
 
 The foundational articles underpinning the most significant advances in vision technology are available for subsequent application in agriculture, specifically in greenhouses.
